@@ -43,4 +43,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-[1.0.0]: https://github.com/ao-maekawa/doc-sync-advisor/releases/tag/v1.0.0
+[1.0.0]: https://github.com/MaekawaAo0604/doc-sync-assist/releases/tag/v1.0.0
