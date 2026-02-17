@@ -56,14 +56,14 @@ Doc Sync Advisorは、コード変更時に関連ドキュメントの更新を�
 ### Claude Codeから直接インストール
 
 ```bash
-/plugin install doc-sync-advisor@github:MaekawaAo0604/doc-sync-assist
+/plugin install doc-sync-advisor@github:MaekawaAo0604/doc-sync-advisor
 ```
 
 ### ローカルでのテスト（開発者向け）
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/MaekawaAo0604/doc-sync-assist.git
+git clone https://github.com/MaekawaAo0604/doc-sync-advisor.git
 cd doc-sync-advisor
 
 # Claude Codeのスキルディレクトリにシンボリックリンクを作成
@@ -135,14 +135,14 @@ MIT License - 詳細は [LICENSE](LICENSE) をご覧ください。
 
 ## 貢献
 
-バグ報告や機能リクエストは [Issues](https://github.com/MaekawaAo0604/doc-sync-assist/issues) からお願いします。
+バグ報告や機能リクエストは [Issues](https://github.com/MaekawaAo0604/doc-sync-advisor/issues) からお願いします。
 
 プルリクエストも歓迎します！
 
 ## サポート
 
 - 📖 [詳細なリファレンス](./skills/doc-sync-advisor/reference.md)
-- 💬 [Issues](https://github.com/MaekawaAo0604/doc-sync-assist/issues)
+- 💬 [Issues](https://github.com/MaekawaAo0604/doc-sync-advisor/issues)
 - 🌟 気に入ったらスターをお願いします！
 
 ## 関連リンク
