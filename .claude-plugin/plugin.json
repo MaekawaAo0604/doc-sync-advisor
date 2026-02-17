@@ -1,0 +1,20 @@
+{
+  "name": "doc-sync-advisor",
+  "description": "git pushの前にドキュメント更新を提案。コード変更を分析し、LLMで関連ドキュメントを自動マッピング。具体的な修正文を生成します。",
+  "version": "1.0.0",
+  "author": {
+    "name": "ao-maekawa",
+    "email": ""
+  },
+  "homepage": "https://github.com/ao-maekawa/doc-sync-advisor",
+  "repository": "https://github.com/ao-maekawa/doc-sync-advisor",
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "git",
+    "code-sync",
+    "automation",
+    "claude-code-plugin",
+    "claude-code-skill"
+  ]
+}

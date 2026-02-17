@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules (if any)
+node_modules/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# User-specific mapping files (should be in ~/.claude/skills/)
+mappings/code-doc-mapping.json
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# OS generated files
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "",
+  "description": "コードとドキュメントの関連性マッピング。このファイルは自動生成されます。",
+  "mappings": [
+    {
+      "id": "example-typescript-api",
+      "codePattern": "src/**/*.ts",
+      "relatedDocs": [
+        "docs/api/**/*.md",
+        "README.md"
+      ],
+      "analysisRules": {
+        "checkPublicAPI": true,
+        "checkExamples": true,
+        "checkTypeDefinitions": true
+      },
+      "priority": "high"
+    },
+    {
+      "id": "example-tests",
+      "codePattern": "tests/**/*.spec.ts",
+      "relatedDocs": [
+        "docs/testing/**/*.md",
+        "CONTRIBUTING.md"
+      ],
+      "analysisRules": {
+        "checkTestCoverage": true,
+        "checkTestExamples": true
+      },
+      "priority": "medium"
+    },
+    {
+      "id": "example-config",
+      "codePattern": "*.config.{js,ts,json}",
+      "relatedDocs": [
+        "README.md",
+        "docs/setup/**/*.md"
+      ],
+      "analysisRules": {
+        "checkConfigOptions": true
+      },
+      "priority": "medium"
+    }
+  ]
+}
